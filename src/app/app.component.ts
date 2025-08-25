@@ -1,11 +1,10 @@
 import { Component } from '@angular/core';
+import { ChatComponent } from './chat/chat.component';
 
 @Component({
   selector: 'app-root',
-  imports: [],
-  templateUrl: './app.component.html',
-  styleUrl: './app.component.css'
+  standalone: true,
+  imports: [ChatComponent],
+  template: `<app-chat />`,
 })
-export class AppComponent {
-  title = 'gemini-chat';
-}
+export class AppComponent {}
